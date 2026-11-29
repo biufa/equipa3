@@ -73,16 +73,6 @@ O projecto foi desenvolvido colaborativamente por seis integrantes, cada um com 
 - Implementar a funcionalidade de remoção de tarefas.
 - Garantir a actualização da interface após estas operações.
 
-### 2.6. Josué — Desenvolvedor JavaScript e Documentação
-
-**Responsabilidades:**
-- Implementar o módulo de estatísticas das tarefas.
-- Calcular e apresentar o total de tarefas, tarefas concluídas e pendentes.
-- Actualizar a documentação do projecto no ficheiro README.md.
-- Apoiar a verificação das funcionalidades implementadas.
-
----
-
 ## 3. Objectivo Académico
 
 Para além do desenvolvimento da aplicação, o projecto tem como objectivo colocar em prática os conhecimentos adquiridos sobre Git e GitHub, através do trabalho colaborativo.
