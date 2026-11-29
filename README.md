@@ -73,7 +73,7 @@ O projecto foi desenvolvido colaborativamente por seis integrantes, cada um com 
 - Implementar a funcionalidade de remoção de tarefas.
 - Garantir a actualização da interface após estas operações.
 
-### 2.6. Zambela — Desenvolvedor JavaScript e Documentação
+### 2.6. Josué — Desenvolvedor JavaScript e Documentação
 
 **Responsabilidades:**
 - Implementar o módulo de estatísticas das tarefas.
